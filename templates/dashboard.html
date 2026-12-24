@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+<h1>Welcome, {{ user["name"] }}</h1>
+<p>Email: {{ user["email"] }}</p>
+<p>Joined: {{ user["created_at"] }} UTC</p>
+<form method="post" action="{{ url_for('logout') }}">
+  <button type="submit">Log out</button>
+</form>
+{% endblock %}
